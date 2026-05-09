@@ -1,0 +1,21 @@
+# 敏感文件
+settings.json
+settings.local.json
+history.jsonl
+
+# 运行时数据
+sessions/
+telemetry/
+backups/
+cache/
+file-history/
+shell-snapshots/
+session-env/
+plans/
+tasks/
+plugins/
+projects/
+ide/
+
+# 系统
+.last-cleanup
